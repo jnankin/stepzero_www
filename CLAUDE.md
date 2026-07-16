@@ -2,7 +2,7 @@
 
 Marketing site for Step Zero, an AI lab for mental health ("Building the future
 of Mental Health"). Dark theme, Quicksand font, fully static — no build step,
-no dependencies, no framework. Deployed on GitHub Pages at https://mystepzero.com
+no dependencies, no framework. Deployed on GitHub Pages at https://www.mystepzero.com
 (repo: jnankin/stepzero_www, served from `main` branch root; the `CNAME` file
 configures the custom domain — do not delete it).
 

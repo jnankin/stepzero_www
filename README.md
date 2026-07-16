@@ -1,11 +1,11 @@
-# Step Zero — mystepzero.com
+# Step Zero — www.mystepzero.com
 
 Marketing site for **Step Zero**, an AI lab building the future of mental
 health. A single-page, dark-theme site featuring a scroll-driven journey: a
 figure walks through a neon city, a desert night, and a jungle, then climbs a
 staircase into the sunrise.
 
-**Live site:** https://mystepzero.com
+**Live site:** https://www.mystepzero.com
 
 ## Stack
 
